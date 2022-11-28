@@ -11,4 +11,4 @@ Happy automating!
 
 
 
-_P.S. These docs will look a little sparse as I migrate content out of README and into these pages. 🐻 Bear with me :D.
+_P.S. These docs will look a little sparse as I migrate content out of README and into these pages. 🐻 Bear with me :D._
